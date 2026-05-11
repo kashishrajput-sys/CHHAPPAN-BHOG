@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chhappan Bhog Patna | Best Sweet Shop & Bakery in Patna</title>
+    <meta name="description" content="Chhappan Bhog Patna - Best sweet shop, bakery & snacks in Patna. Fresh mithai, breakfast, fast food & bulk orders available.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Chhappan Bhog Patna - Best Mithai Shop">
+    <meta property="og:description" content="Fresh Sweets, Bakery Items & Snacks in Patna">
+    <meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20sweet%20shop.jpg?width=1200">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.g
+    oogleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Local Business Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Chhappan Bhog Patna",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "West Boring Canal Road",
+        "addressLocality": "Patna",
+        "addressRegion": "Bihar",
+        "addressCountry": "India"
+      },
+      "servesCuisine": "Indian Sweets, Snacks, Bakery",
+      "telephone": "+91XXXXXXXXXX",
+      "openingHours": "Mo-Su 09:00-22:00",
+      "priceRange": "$$"
+    }
+    </script>
+</head>
+<body class="bg-[#fffaf3] text-slate-900">
+
+    <!-- NAVBAR -->
+    <header class="site-header fixed w-full z-50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-4 py-3 lg:px-6">
+            <a href="#home" class="brand" aria-label="Chhappan Bhog Home">
+                <span class="brand-mark">56</span>
+                <span>
+                    <strong>Chhappan Bhog</strong>
+                    <small>Patna</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle md:hidden" type="button" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-links hidden md:flex" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#products">Products</a>
+                <a href="#specialty">Specialty</a>
+                <a href="#about">About</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="header-actions hidden sm:flex">
+                <a href="tel:+91XXXXXXXXXX" class="btn btn-red btn-sm">
+                    <i class="fas fa-phone"></i> Call
+                </a>
+                <a href="https://wa.me/91XXXXXXXXXX" class="btn btn-green btn-sm">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <button class="btn btn-gold btn-sm open-product-drawer" type="button">
+                    <i class="fas fa-bag-shopping"></i> Products
+                </button>
+            </div>
+        </div>
+
+        <nav class="mobile-nav md:hidden" aria-label="Mobile navigation">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#products">Products</a>
+            <a href="#specialty">Specialty</a>
+            <a href="#about">About</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+            <div class="grid grid-cols-2 gap-3 pt-2">
+                <a href="tel:+91XXXXXXXXXX" class="btn btn-red btn-sm"><i class="fas fa-phone"></i> Call</a>
+                <a href="https://wa.me/91XXXXXXXXXX" class="btn btn-green btn-sm"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            </div>
+            <button class="btn btn-gold btn-sm open-product-drawer" type="button">
+                <i class="fas fa-bag-shopping"></i> Browse Products
+            </button>
+        </nav>
+    </header>
+
+    <!-- PRODUCT DRAWER -->
+    <div class="drawer-backdrop" aria-hidden="true"></div>
+    <aside class="product-drawer" aria-label="Product menu" aria-hidden="true">
+        <button class="drawer-close" type="button" aria-label="Close product menu">
+            <i class="fas fa-xmark"></i>
+        </button>
+        <p class="drawer-kicker">What are you looking for?</p>
+        <label class="drawer-search">
+            <span class="sr-only">Search products</span>
+            <input type="search" placeholder="Search Products..." id="productSearch">
+            <i class="fas fa-magnifying-glass"></i>
+        </label>
+        <button class="drawer-menu-btn" type="button">Menu</button>
+
+        <div class="drawer-group is-open">
+            <button class="drawer-group-title" type="button">
+                Sweets <span><i class="fas fa-minus"></i></span>
+            </button>
+            <div class="drawer-group-panel">
+                <a href="#products">Dry Fruits Sweets</a>
+                <a href="#products">Pure Ghee Sweets</a>
+                <a href="#products">Bengali Sweets</a>
+                <a href="#products">Khoya And Other Sweets</a>
+            </div>
+        </div>
+        <div class="drawer-group">
+            <button class="drawer-group-title" type="button">
+                Namkeen <span><i class="fas fa-plus"></i></span>
+            </button>
+            <div class="drawer-group-panel">
+                <a href="#products">Mixture</a>
+                <a href="#products">Dry Snacks</a>
+            </div>
+        </div>
+        <div class="drawer-group">
+            <button class="drawer-group-title" type="button">
+                Bakery <span><i class="fas fa-plus"></i></span>
+            </button>
+            <div class="drawer-group-panel">
+                <a href="#products">Cakes</a>
+                <a href="#products">Cookies</a>
+            </div>
+        </div>
+        <div class="drawer-group">
+            <button class="drawer-group-title" type="button">
+                Hampers And Dry Fruits <span><i class="fas fa-plus"></i></span>
+            </button>
+            <div class="drawer-group-panel">
+                <a href="#products">Festival Hampers</a>
+                <a href="#products">Dry Fruit Boxes</a>
+            </div>
+        </div>
+        <a class="drawer-link" href="#contact"><i class="far fa-user"></i> Login / Register</a>
+        <a class="drawer-link" href="#products"><i class="far fa-heart"></i> Wishlist</a>
+    </aside>
+
+    <!-- HERO -->
+    <section id="home" class="hero-bg text-white min-h-screen flex items-center">
+        <div class="hero-content max-w-7xl mx-auto px-4 lg:px-6">
+            <p class="eyebrow reveal">Pure Vegetarian Sweet Shop & Bakery</p>
+            <h1 class="reveal text-shimmer">Fresh Sweets, Bakery & Snacks in Patna</h1>
+            <p class="hero-subtitle reveal">Premium mithai, warm snacks, breakfast favorites, and bulk orders crafted fresh every day at West Boring Canal Road.</p>
+            <div class="hero-actions reveal">
+                <a href="tel:+91XXXXXXXXXX" class="btn btn-light">
+                    <i class="fas fa-phone"></i> Call Now
+                </a>
+                <a href="https://wa.me/91XXXXXXXXXX" class="btn btn-green">
+                    <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                </a>
+                <a href="#contact" class="btn btn-gold">
+                    <i class="fas fa-location-dot"></i> Get Directions
+                </a>
+                <button class="btn btn-red open-product-drawer" type="button">
+                    <i class="fas fa-store"></i> View Products
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section class="section section-lift">
+        <div class="feature-grid max-w-7xl mx-auto px-4 lg:px-6">
+            <div class="feature-card reveal"><span>🌱</span><strong>Pure Veg</strong></div>
+            <div class="feature-card reveal"><span>🚫</span><strong>No Onion Garlic</strong></div>
+            <div class="feature-card reveal"><span>🍛</span><strong>Breakfast & Lunch</strong></div>
+            <div class="feature-card reveal"><span>👨‍👩‍👧</span><strong>Family Friendly</strong></div>
+        </div>
+    </section>
+
+    <!-- POPULAR ITEMS -->
+    <section class="section bg-warm">
+        <div class="section-heading reveal">
+            <span>Customer Favorites</span>
+            <h2>Popular Items</h2>
+        </div>
+        <div class="item-grid max-w-7xl mx-auto px-4 lg:px-6">
+            <div class="item-card reveal">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rasgulla.jpg?width=700" alt="Fresh rasgulla" loading="lazy">
+                <h3>Rasgulla</h3>
+            </div>
+            <div class="item-card reveal">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gulab%20Jamun.jpg?width=700" alt="Gulab jamun" loading="lazy">
+                <h3>Gulab Jamun</h3>
+            </div>
+            <div class="item-card reveal">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kaju%20katli%20dessert%20-%20top%20view.jpg?width=700" alt="Kaju katli" loading="lazy">
+                <h3>Kaju Katli</h3>
+            </div>
+            <div class="item-card reveal">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi.jpg?width=700" alt="Crispy jalebi" loading="lazy">
+                <h3>Jalebi</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO STYLE PROMO -->
+    <section class="promo-strip">
+        <div class="promo-track">
+            <span>Fresh mithai daily</span>
+            <i class="fas fa-star"></i>
+            <span>Wedding & festival orders</span>
+            <i class="fas fa-star"></i>
+            <span>Bakery, snacks & hampers</span>
+            <i class="fas fa-star"></i>
+            <span>Pure vegetarian kitchen</span>
+            <i class="fas fa-star"></i>
+        </div>
+        <div class="promo-video-card reveal">
+            <div class="promo-play"><i class="fas fa-play"></i></div>
+            <p>Today's Fresh Counter</p>
+            <strong>Hot jalebi, premium sweets, bakery boxes and gift hampers ready for pickup.</strong>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SLIDER -->
+    <section id="products" class="section">
+        <div class="section-heading reveal">
+            <span>Shop The Counter</span>
+            <h2>View All Products</h2>
+        </div>
+        <div class="slider-shell max-w-7xl mx-auto px-4 lg:px-6 reveal">
+            <button class="slider-btn slider-prev" type="button" aria-label="Previous products"><i class="fas fa-chevron-left"></i></button>
+            <div class="product-slider" data-slider>
+                <article class="product-card">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gulab%20Jamun.jpg?width=700" alt="Gulab Jamun">
+                    <div><span>Sweets</span><h3>Gulab Jamun</h3><p>Soft, warm and syrup-rich.</p></div>
+                    <button type="button">Add to Wishlist</button>
+                </article>
+                <article class="product-card">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kaju%20katli%20dessert%20-%20top%20view.jpg?width=700" alt="Kaju Katli">
+                    <div><span>Dry Fruit Sweets</span><h3>Kaju Katli</h3><p>Premium cashew mithai.</p></div>
+                    <button type="button">Add to Wishlist</button>
+                </article>
+                <article class="product-card">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi.jpg?width=700" alt="Jalebi">
+                    <div><span>Hot Snacks</span><h3>Jalebi</h3><p>Crispy, juicy and fresh.</p></div>
+                    <button type="button">Add to Wishlist</button>
+                </article>
+                <article class="product-card">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rasgulla.jpg?width=700" alt="Rasgulla">
+                    <div><span>Bengali Sweets</span><h3>Rasgulla</h3><p>Light, spongy classic.</p></div>
+                    <button type="button">Add to Wishlist</button>
+                </article>
+                <article class="product-card">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Assorted%20Indian%20Sweets.jpg?width=800" alt="Assorted sweets">
+                    <div><span>Hampers</span><h3>Gift Box</h3><p>Perfect for celebrations.</p></div>
+                    <button type="button">Add to Wishlist</button>
+                </article>
+            </div>
+            <button class="slider-btn slider-next" type="button" aria-label="Next products"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- SPECIALTY SLIDER -->
+    <section id="specialty" class="section bg-warm specialty-section">
+        <div class="section-heading reveal">
+            <span>Our Specialty</span>
+            <h2>Freshness You Can Taste</h2>
+        </div>
+        <div class="specialty-slider max-w-7xl mx-auto px-4 lg:px-6 reveal" data-specialty-slider>
+            <article class="specialty-slide is-active">
+                <i class="fas fa-mortar-pestle"></i>
+                <h3>Pure Ghee Sweets</h3>
+                <p>Rich traditional recipes made in small batches for better freshness.</p>
+            </article>
+            <article class="specialty-slide">
+                <i class="fas fa-gift"></i>
+                <h3>Festival Hampers</h3>
+                <p>Premium packaging for weddings, offices, family functions and gifting.</p>
+            </article>
+            <article class="specialty-slide">
+                <i class="fas fa-bread-slice"></i>
+                <h3>Bakery Counter</h3>
+                <p>Cakes, cookies and fresh baked items for everyday cravings.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- WHAT MAKES US DIFFERENT -->
+    <section class="section difference-section">
+        <div class="difference-wrap max-w-7xl mx-auto px-4 lg:px-6">
+            <div class="section-heading text-left reveal">
+                <span>What Makes Us Different</span>
+                <h2>Chhappan Bhog freshness, easier browsing</h2>
+                <p class="about-text">A faster, more visual way for customers to explore sweets, snacks, bakery items and festive hampers before they call or order on WhatsApp.</p>
+            </div>
+            <div class="difference-grid">
+                <div class="difference-card reveal"><i class="fas fa-bolt"></i><h3>Quick Ordering</h3><p>Call and WhatsApp actions stay visible when customers are ready.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <div class="about-wrap max-w-6xl mx-auto px-4 lg:px-6">
+            <div class="section-heading text-left reveal">
+                <span>About Us</span>
+                <h2>Trusted Mithai, Bakery & Snacks in Patna</h2>
+            </div>
+            <p class="about-text reveal">Chhappan Bhog in West Boring Canal Road, Patna is a renowned bakery and sweet shop offering a wide variety of freshly made sweets, snacks, and bakery items. Known for quality ingredients and local trust.</p>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="section bg-warm">
+        <div class="section-heading reveal">
+            <span>Fresh Every Day</span>
+            <h2>Our Menu</h2>
+        </div>
+        <div class="menu-grid max-w-6xl mx-auto px-4 lg:px-6">
+            <div class="menu-card reveal">
+                <div class="menu-icon"><i class="fas fa-cookie-bite"></i></div>
+                <h3>Sweets</h3>
+                <ul>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="kaju-katli"><span>Kaju Katli</span><strong>₹800/kg</strong></button></li>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="rasgulla"><span>Rasgulla</span><strong>₹300/kg</strong></button></li>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="laddu"><span>Laddu</span><strong>₹400/kg</strong></button></li>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="gulab-jamun"><span>Gulab Jamun</span><strong>₹350/kg</strong></button></li>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="motichoor-laddu"><span>Motichoor Laddu</span><strong>₹450/kg</strong></button></li>
+                </ul>
+            </div>
+
+            <div class="menu-card reveal">
+                <div class="menu-icon"><i class="fas fa-bowl-food"></i></div>
+                <h3>Snacks</h3>
+                <ul>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="samosa"><span>Samosa</span><strong>₹20</strong></button></li>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="kachori"><span>Kachori</span><strong>₹25</strong></button></li>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="chaat"><span>Chaat</span><strong>₹50</strong></button></li>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="pani-puri"><span>Pani Puri</span><strong>₹40</strong></button></li>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="dahi-vada"><span>Dahi Vada</span><strong>₹60</strong></button></li>
+                </ul>
+            </div>
+
+            <div class="menu-card reveal">
+                <div class="menu-icon"><i class="fas fa-mug-hot"></i></div>
+                <h3>Breakfast</h3>
+                <ul>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="poori-sabji"><span>Poori Sabji</span><strong>₹60</strong></button></li>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="chole-bhature"><span>Chole Bhature</span><strong>₹80</strong></button></li>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="idli-sambhar"><span>Idli Sambhar</span><strong>₹70</strong></button></li>
+                </ul>
+            </div>
+
+            <div class="menu-card reveal">
+                <div class="menu-icon"><i class="fas fa-burger"></i></div>
+                <h3>Fast Food</h3>
+                <ul>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="noodles"><span>Noodles</span><strong>₹90</strong></button></li>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="fried-rice"><span>Fried Rice</span><strong>₹100</strong></button></li>
+                    <li><button class="menu-detail-btn" type="button" data-menu-item="burger"><span>Burger</span><strong>₹80</strong></button></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU DETAIL POPUP -->
+    <div class="menu-modal" aria-hidden="true">
+        <div class="menu-modal-backdrop"></div>
+        <article class="menu-modal-card" role="dialog" aria-modal="true" aria-labelledby="menuModalTitle">
+            <button class="menu-modal-close" type="button" aria-label="Close menu detail">
+                <i class="fas fa-xmark"></i>
+            </button>
+            <img class="menu-modal-image" src="" alt="">
+            <div class="menu-modal-content">
+                <span class="menu-modal-category">Fresh Menu</span>
+                <h3 id="menuModalTitle">Menu Item</h3>
+                <strong class="menu-modal-price">₹0</strong>
+                <p class="menu-modal-note">Freshly prepared with care.</p>
+                <div class="menu-modal-actions">
+                    <a href="tel:+91XXXXXXXXXX" class="btn btn-red"><i class="fas fa-phone"></i> Call to Order</a>
+                    <a href="https://wa.me/91XXXXXXXXXX" class="btn btn-green"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                </div>
+            </div>
+        </article>
+    </div>
+
+    <!-- TESTIMONIALS -->
+    <section class="section">
+        <div class="section-heading reveal">
+            <span>Reviews</span>
+            <h2>What Our Customers Say</h2>
+        </div>
+        <div class="testimonial-grid max-w-6xl mx-auto px-4 lg:px-6">
+            <div class="testimonial-card reveal">"Best Kaju Katli in Patna! Fresh and tasty every time."</div>
+            <div class="testimonial-card reveal">"Bulk order ke liye best place. Quality bahut acchi hai."</div>
+            <div class="testimonial-card reveal">"Breakfast aur sweets dono ke liye regular aate hain."</div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section bg-warm">
+        <div class="section-heading reveal">
+            <span>Freshly Made</span>
+            <h2>Gallery</h2>
+        </div>
+        <div class="gallery-grid max-w-7xl mx-auto px-4 lg:px-6">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Assorted%20Indian%20Sweets.jpg?width=800" alt="Assorted Indian sweets" loading="lazy" class="reveal">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20sweet%20shop.jpg?width=800" alt="Mithai counter" loading="lazy" class="reveal">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sweet%20shop.jpg?width=800" alt="Bakery and sweet shop display" loading="lazy" class="reveal">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Juicy%20Jalebi.jpg?width=800" alt="Indian snacks and jalebi" loading="lazy" class="reveal">
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services-section text-center">
+        <div class="section-heading reveal">
+            <span>Facilities</span>
+            <h2>Our Services</h2>
+        </div>
+        <div class="services-grid max-w-6xl mx-auto px-4 lg:px-6">
+            <div class="service-pill reveal"><i class="fas fa-check"></i> Pure Veg</div>
+            <div class="service-pill reveal"><i class="fas fa-check"></i> Vegan Options</div>
+            <div class="service-pill reveal"><i class="fas fa-check"></i> Indoor Seating</div>
+            <div class="service-pill reveal"><i class="fas fa-check"></i> Bulk Orders</div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+        <div class="contact-wrap max-w-7xl mx-auto px-4 lg:px-6">
+            <div class="contact-card reveal">
+                <div class="section-heading text-left">
+                    <span>Visit Us</span>
+                    <h2>Contact Us</h2>
+                </div>
+                <p><i class="fas fa-location-dot"></i> West Boring Canal Road, Patna</p>
+                <p><i class="fas fa-clock"></i> 9 AM - 10 PM</p>
+
+                <div class="contact-actions">
+                    <a href="tel:+91XXXXXXXXXX" class="btn btn-red">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                    <a href="https://wa.me/91XXXXXXXXXX" class="btn btn-green">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="map-card reveal">
+                <iframe title="Chhappan Bhog Patna location map"
+                    src="https://maps.google.com/maps?q=West+Boring+Canal+Road+Patna&t=&z=15&ie=UTF8&iwloc=&output=embed">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- STICKY WHATSAPP -->
+    <a href="https://wa.me/91XXXXXXXXXX" class="sticky-whatsapp" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i> <span>Chat</span>
+    </a>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>© 2026 Chhappan Bhog Patna | Best Sweet Shop in Patna</p>
+        <small>Food photos via Wikimedia Commons contributors.</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

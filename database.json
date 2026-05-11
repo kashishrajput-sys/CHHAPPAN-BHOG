@@ -1,0 +1,134 @@
+{
+  "products": [
+    {
+      "id": "kaju-katli",
+      "name": "Kaju Katli",
+      "category": "Sweets",
+      "price": "₹800/kg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaju%20katli%20dessert%20-%20top%20view.jpg?width=900",
+      "note": "A premium cashew mithai with a smooth texture and rich festive taste."
+    },
+    {
+      "id": "rasgulla",
+      "name": "Rasgulla",
+      "category": "Sweets",
+      "price": "₹300/kg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rasgulla.jpg?width=900",
+      "note": "Soft, juicy, and light rasgulla prepared for a fresh melt-in-mouth experience."
+    },
+    {
+      "id": "laddu",
+      "name": "Laddu",
+      "category": "Sweets",
+      "price": "₹400/kg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Boondi%20Laddu.JPG?width=900",
+      "note": "A classic sweet made for puja, festivals, birthdays, and every happy moment at home."
+    },
+    {
+      "id": "gulab-jamun",
+      "name": "Gulab Jamun",
+      "category": "Sweets",
+      "price": "₹350/kg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gulab%20jamun.jpg?width=900",
+      "note": "Warm, soft, syrup-rich gulab jamun that brings comfort and sweetness to every plate."
+    },
+    {
+      "id": "motichoor-laddu",
+      "name": "Motichoor Laddu",
+      "category": "Sweets",
+      "price": "₹450/kg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Motichoor%20Laddu.jpg?width=900",
+      "note": "Fine boondi pearls shaped into a rich festive laddu, ideal for gifting."
+    },
+    {
+      "id": "samosa",
+      "name": "Samosa",
+      "category": "Snacks",
+      "price": "₹20",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Samosachutney.jpg?width=900",
+      "note": "Crispy outside, flavorful inside. Best enjoyed hot with chutney."
+    },
+    {
+      "id": "kachori",
+      "name": "Kachori",
+      "category": "Snacks",
+      "price": "₹25",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Club%20Kachori.JPG?width=900",
+      "note": "A crunchy and satisfying snack with bold Indian flavors."
+    },
+    {
+      "id": "chaat",
+      "name": "Chaat",
+      "category": "Snacks",
+      "price": "₹50",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Papadi%20Chat.jpg?width=900",
+      "note": "Tangy, spicy, sweet, and crunchy in every bite."
+    },
+    {
+      "id": "pani-puri",
+      "name": "Pani Puri",
+      "category": "Snacks",
+      "price": "₹40",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Delhi%20Pani%20Puri.JPG?width=900",
+      "note": "Crisp puris with refreshing spicy water for a burst of flavor."
+    },
+    {
+      "id": "dahi-vada",
+      "name": "Dahi Vada",
+      "category": "Snacks",
+      "price": "₹60",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dahi%20vada.jpg?width=900",
+      "note": "Cool, creamy, and balanced with chutneys and masala."
+    },
+    {
+      "id": "poori-sabji",
+      "name": "Poori Sabji",
+      "category": "Breakfast",
+      "price": "₹60",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Puri%20Bhaji.JPG?width=900",
+      "note": "A hearty breakfast plate with soft pooris and homestyle sabji."
+    },
+    {
+      "id": "chole-bhature",
+      "name": "Chole Bhature",
+      "category": "Breakfast",
+      "price": "₹80",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Plate%20of%20Chole%20Bhature.JPG?width=900",
+      "note": "Fluffy bhature with rich chole, a filling North Indian breakfast choice."
+    },
+    {
+      "id": "idli-sambhar",
+      "name": "Idli Sambhar",
+      "category": "Breakfast",
+      "price": "₹70",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Idli-Sambar.JPG?width=900",
+      "note": "Soft idlis with warm sambhar for a light, comforting breakfast."
+    },
+    {
+      "id": "noodles",
+      "name": "Noodles",
+      "category": "Fast Food",
+      "price": "₹90",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Veg%20Noodles.JPG?width=900",
+      "note": "Freshly tossed noodles with vegetables and bold flavor."
+    },
+    {
+      "id": "fried-rice",
+      "name": "Fried Rice",
+      "category": "Fast Food",
+      "price": "₹100",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vegetable%20Fried%20Rice.JPG?width=900",
+      "note": "A satisfying rice plate with vegetables and balanced seasoning."
+    },
+    {
+      "id": "burger",
+      "name": "Burger",
+      "category": "Fast Food",
+      "price": "₹80",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Veggie-Burger.JPG?width=900",
+      "note": "A quick, tasty vegetarian burger for kids, families, and fast-food cravings."
+    }
+  ],
+  "orders": [],
+  "contacts": []
+}

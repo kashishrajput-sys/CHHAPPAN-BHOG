@@ -1,0 +1,22 @@
+{
+  "name": "chhappan-bhog-website",
+  "version": "1.0.0",
+  "description": "Chhappan Bhog Patna website with Node.js, Express.js and a simple JSON database.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "chhappan-bhog",
+    "patna",
+    "express",
+    "restaurant",
+    "sweets"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.3"
+  }
+}
